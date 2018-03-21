@@ -1,15 +1,14 @@
-## Possible field settings
-### Field title
+## Field title
 Main purpose of field title is you own reference in backend although field title in some cases can be seen in frontend as well, depending on your settings. Please read below to find out how this setting effect each field type.
-### Placeholder
+## Placeholder
 This option is available only on very few filed types (textarea,text,email,select). Please read below to find out how this setting effect each field type.
-###Field type
+##Field type
 Different fields completes different functions. Some fields are allowed only once per form. Please read Available field types and their setting to find out what each field type do.
-### Options
+## Options
 One option per line. Please read Available field types and their setting to find out how this setting effect each field type.
-### Extra classes
+## Extra classes
 This is advanced option and needed only for experienced developer whom understand how CSS works. This option allows to add custom classes to field’s parent <li> element. Each class can be separated by white space.
-### GET Variable
+## GET Variable
 To be able to use this setting you need to understand how GET variables works. GET Variable are passed via url, therefore it’s easy to implement them even for  inexperienced users.For e.g. http://nutmedia.co.uk/?product=Chocolate
 In this case GET variable name is product and value is equals to Chocolate.
 
