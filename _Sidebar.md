@@ -1,7 +1,0 @@
-Introduction
-
-Examples
-
-Documentation
-
-Donate
