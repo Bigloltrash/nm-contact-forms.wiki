@@ -6,5 +6,5 @@ The plugin supports various form field types and has neat admin user interface. 
 
 ## Table of Contents
 * [Examples](https://github.com/Bigloltrash/nm-contact-forms/wiki/Examples)
-* Documentation
+* [Documentation](https://github.com/Bigloltrash/nm-contact-forms/wiki/Documentation)
 * Donate
