@@ -1,5 +1,5 @@
 ## TEXT
-### Field title
+#### Field title
 Shows in frontend as label if “show labels” option is enabled on the form.
 ### Placeholder
 Shows as placeholder of input field.
