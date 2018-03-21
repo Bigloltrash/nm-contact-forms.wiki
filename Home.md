@@ -5,6 +5,6 @@ Plugin has 2 built-in anti-spam solutions : HoneyPot and NoCaptcha reCaptcha.
 The plugin supports various form field types and has neat admin user interface. Besides all that it is completly free to use.
 
 ## Table of Contents
-* [Examples](https://github.com/Bigloltrash/nm-contact-forms/wiki/Examples)
+* [Possible Field settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Possible-field-settings)
 * [Documentation](https://github.com/Bigloltrash/nm-contact-forms/wiki/Documentation)
 * Donate
