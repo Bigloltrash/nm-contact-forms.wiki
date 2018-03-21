@@ -15,3 +15,6 @@ In this case GET variable name is product and value is equals to Chocolate.
 To save some time for users you can simply create your own GET variables when creating a link to the contact us page, and pass wanted known info to the form so user doesn’t have to re-enter it or in some cases pre-select a field.Let’s say you have product name field in your form. It’s information you already have, so you can save some time by pre-filling that field for the user by using GET variable.You need to create link to contact form field with GET variable, and specify GET variable name in field options.
 
 ![Get Variable](https://github.com/Bigloltrash/nm-contact-forms/blob/master/getvar.jpg)
+For e.g. http://nutmedia.co.uk/contact-me?product=Chocolate
+
+In this e.g. my GET variable name is “product”, if user hits contact us url with that variable he will see that Product name field is already filled with the value  (Chocolate)
