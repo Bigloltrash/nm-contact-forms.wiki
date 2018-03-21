@@ -9,4 +9,5 @@ The plugin supports various form field types and has neat admin user interface. 
 * [Available text field types and their settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-text-field-types-and-their-settings)
 * [Available contact fields types and settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-contact-fields-and-settings)
 * [Available button fields type and settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-button-fields-type-and-settings)
-* [Available Anti-spam field types and settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-Anti-spam-field-types-and-settings)
+* [Available anti-spam field types and settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-Anti-spam-field-types-and-settings)
+* [Available other field types and settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-Anti-spam-field-types-and-settings)
