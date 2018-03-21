@@ -9,3 +9,10 @@ Coma separated file extensions, for example if you want user to submit only imag
 Max file size defined in bytes. 1 000 000 Bytes ~ 1 MB.  If files exceeds allowed maximum side form will fail from sending.
 ### Extra classes
 Add custom class to field’s parent element.
+## GET Variable (hidden)
+### Field title
+Shows in frontend as label if “show labels” option is enabled on the form.
+### GET Variable
+Will fill hidden input field based on GET variable’s value, if GET variable name is isset on form page.
+### Extra classes
+Add custom class to field’s parent element.
