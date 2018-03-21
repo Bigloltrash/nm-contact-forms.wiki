@@ -7,7 +7,8 @@ Different fields completes different functions. Some fields are allowed only onc
 ## Options
 One option per line. Please read Available field types and their setting to find out how this setting effect each field type.
 ## Extra classes
-This is advanced option and needed only for experienced developer whom understand how CSS works. This option allows to add custom classes to field’s parent <li> element. Each class can be separated by white space.
+This is advanced option and needed only for experienced developer whom understand how CSS works. This option allows to add custom classes to field’s parent element. Each class can be separated by white space.
+
 ## GET Variable
 To be able to use this setting you need to understand how GET variables works. GET Variable are passed via url, therefore it’s easy to implement them even for  inexperienced users.For e.g. http://nutmedia.co.uk/?product=Chocolate
 In this case GET variable name is product and value is equals to Chocolate.
