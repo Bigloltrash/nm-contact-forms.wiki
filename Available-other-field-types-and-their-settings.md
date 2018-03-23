@@ -11,6 +11,7 @@ Max file size defined in bytes. 1 000 000 Bytes ~ 1 MB.  If files exceeds allowe
 ### Extra classes
 Add custom class to field’s parent element.
 ## GET Variable (hidden)
+![Get Variable field type](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-19.png)
 ### Field title
 Shows in frontend as label if “show labels” option is enabled on the form.
 ### GET Variable
