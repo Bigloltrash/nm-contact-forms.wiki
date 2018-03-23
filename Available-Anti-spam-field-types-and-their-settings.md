@@ -5,6 +5,7 @@ Shows in frontend as label if “show labels” option is enabled on the form.
 Add custom class to field’s parent element.
 ![reCaptcha](https://github.com/Bigloltrash/nm-contact-forms/blob/master/captcha.jpg)
 ## Honey Pot
+![Honey Pot field type](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-15.png)
 ### Field title
 Shows in frontend as label if “show labels” option is enabled on the form.
 ### Extra classes
