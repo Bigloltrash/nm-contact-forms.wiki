@@ -1,4 +1,5 @@
 ## TEXT
+![Text Field Type](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-7.png)
 ### Field title
 Shows in frontend as label if “show labels” option is enabled on the form.
 ### Placeholder
