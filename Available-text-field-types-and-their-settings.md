@@ -27,6 +27,7 @@ If enabled, will require user to fill the field.
 ### Extra classes
 Add custom class to field’s parent element.
 ## HTML
+![HTML field type](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-9.png)
 ### Field title
 Shows in frontend as label if “show labels” option is enabled on the form.
 ### HTML
