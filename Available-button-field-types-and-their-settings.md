@@ -13,6 +13,7 @@ If enabled, will require user to fill the field.
 ### Extra classes
 Add custom class to field’s parent element.
 ## CHECKBOXES
+![Checkboxes field type](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-12.png)
 ### Field title
 Shows in frontend as label if “show labels” option is enabled on the form.
 ### GET Variable
