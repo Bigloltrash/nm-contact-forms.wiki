@@ -6,6 +6,7 @@ Shows in frontend as label if “show labels” option is enabled on the form.
 Add custom class to field’s parent element.
 
 To configure Google reCaptcha elements, please go to the[General settings page](https://github.com/Bigloltrash/nm-contact-forms/wiki/General-Settings) :
+
 ![General Captcha settings](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-17.png)
 ## Honey Pot
 ![Honey Pot field type](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-15.png)
