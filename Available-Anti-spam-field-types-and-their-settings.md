@@ -1,4 +1,5 @@
 ## reCaptcha
+![reCaptcha field type](https://github.com/Bigloltrash/nm-contact-forms/blob/master/screenshot-16.png)
 ### Field title
 Shows in frontend as label if “show labels” option is enabled on the form.
 ### Extra classes
