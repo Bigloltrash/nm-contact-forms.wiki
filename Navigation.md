@@ -1,3 +1,4 @@
+# Forms list
 First of all the 2.0 release bings you to the forms list where you can see each form you created with limited informations such as :
 * Form Title
 * Form Shortcode
@@ -11,3 +12,7 @@ Also, you can find 4 buttons :
 4. Deleting button to delete the field
 
 ![NMCF Forms list screenshot](https://github.com/Bigloltrash/nm-contact-forms/blob/master/NMCF-Form-List-Screenshot.png)
+# Modify Form Button
+Click on the Modify Form Button brings you to the detailed form you selected to update its content.
+
+![NMCF Forms list screenshot](https://github.com/Bigloltrash/nm-contact-forms/blob/master/NMCF-Form-detailed-Screenshot.png)
