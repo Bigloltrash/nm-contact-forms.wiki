@@ -1,5 +1,6 @@
 ![NM Contact Forms image](https://github.com/Bigloltrash/nm-contact-forms/blob/master/banner-772x250.png?raw=true)
-# NM Contact Forms
+<br>
+# ![NM Contact Forms Logo](https://github.com/Bigloltrash/nm-contact-forms/blob/master/icon-128x128.jpg) NM Contact Forms
 NM Contact Forms Plugin allow you simple contact form integration into your Wordpress Website.
 Plugin has 2 built-in anti-spam solutions : HoneyPot and NoCaptcha reCaptcha. 
 The plugin supports various form field types and has neat admin user interface. Besides all that it is completly free to use.
