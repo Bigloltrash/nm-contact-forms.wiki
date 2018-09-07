@@ -1,4 +1,5 @@
 * [General plugin settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/General-Settings)
+* [Administration Menu navigation](https://github.com/Bigloltrash/nm-contact-forms/wiki/Navigation)
 * [Possible Field settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Possible-field-settings)
 * [Available text field types and their settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-text-field-types-and-their-settings)
 * [Available contact field types and their settings](https://github.com/Bigloltrash/nm-contact-forms/wiki/Available-contact-field-types-and-their-settings)
